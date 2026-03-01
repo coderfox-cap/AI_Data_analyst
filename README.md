@@ -73,27 +73,6 @@ Upload CSV/Excel → Auto Clean → Statistical Analysis → Chart Generation �
 - Python 3.8+
 - An OpenRouter API key ([get one free](https://openrouter.ai/))
 
-### Installation
-
-```bash
-# Clone the repository
-git clone https://github.com/YOUR_USERNAME/ai-data-intelligence.git
-cd ai-data-intelligence
-
-# Install dependencies
-pip install streamlit pandas plotly openai
-
-# Add your API key
-mkdir .streamlit
-echo '[secrets]' > .streamlit/secrets.toml
-echo 'OPENROUTER_API_KEY = "your-api-key-here"' >> .streamlit/secrets.toml
-
-# Run the app
-streamlit run app.py
-```
-
----
-
 ## 📸 How It Works
 
 1. **Upload** any CSV or Excel file on the Overview page
@@ -138,3 +117,4 @@ This project is open source and available under the [MIT License](LICENSE).
 ## 🤝 Connect
 
 If you found this useful or have ideas for improvements, feel free to open an issue or connect with me on LinkedIn!
+
